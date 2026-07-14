@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nature Scoop | Organic Fruit Ice Cream</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fffef8;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#2e7d32,#81c784);
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+flex-wrap:wrap;
+background:#f5fff1;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:52px;
+margin-bottom:20px;
+color:#2e7d32;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:#ff7043;
+padding:15px 35px;
+color:white;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#ff5722;
+}
+
+.hero img{
+width:450px;
+max-width:100%;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#2e7d32;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.flavors{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+padding:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:120px;
+height:120px;
+object-fit:cover;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.feature{
+background:#e8f5e9;
+padding:30px;
+border-radius:15px;
+text-align:center;
+}
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.contact{
+text-align:center;
+background:#2e7d32;
+color:white;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact p{
+margin:8px 0;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🍓 Nature Scoop</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#flavors">Flavors</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Real Fruits.<br>Real Taste.<br>100% Organic.</h1>
+
+<p>
+Enjoy handcrafted ice creams made from fresh fruits,
+organic milk, and natural ingredients.
+No preservatives. No artificial colors.
+Just pure happiness in every scoop.
+</p>
+
+<a href="#" class="btn">Explore Flavors</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700" alt="Ice Cream">
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700">
+
+<div>
+
+<h3>Healthy Meets Delicious</h3>
+
+<br>
+
+<p>
+
+At Nature Scoop, we believe desserts should be healthy too.
+
+Our ice creams are prepared using:
+
+<br><br>
+
+✔ Fresh seasonal fruits
+
+<br>
+
+✔ Organic milk
+
+<br>
+
+✔ Natural sweeteners
+
+<br>
+
+✔ No artificial flavors
+
+<br>
+
+✔ No preservatives
+
+<br><br>
+
+Every scoop is crafted with love and freshness.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="flavors">
+
+<h2 class="section-title">Popular Fruit Flavors</h2>
+
+<div class="flavors">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7?w=300">
+<h3>Mango Delight</h3>
+<p>Made from Alphonso mangoes.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1464306076886-da185f6a9d05?w=300">
+<h3>Strawberry Bliss</h3>
+<p>Fresh strawberries with creamy goodness.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=300">
+<h3>Blueberry Dream</h3>
+<p>Rich antioxidant-filled blueberries.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574226516831-e1dff420e37f?w=300">
+<h3>Kiwi Fresh</h3>
+<p>Refreshing tropical kiwi flavor.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=300">
+<h3>Pineapple Paradise</h3>
+<p>Sweet and juicy pineapple.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=300">
+<h3>Mixed Berry</h3>
+<p>Berry explosion in every bite.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Why Choose Us?</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>🌿 Organic Ingredients</h3>
+<p>Only certified natural ingredients.</p>
+</div>
+
+<div class="feature">
+<h3>🍓 Fresh Fruits</h3>
+<p>Real fruit pulp in every scoop.</p>
+</div>
+
+<div class="feature">
+<h3>🥛 Farm Fresh Milk</h3>
+<p>Locally sourced premium milk.</p>
+</div>
+
+<div class="feature">
+<h3>❤️ No Preservatives</h3>
+<p>Healthy for every family.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="testimonials">
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"The mango flavor tastes exactly like fresh fruit!"</p>
+<b>- Priya</b>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"Best organic ice cream I've ever had."</p>
+<b>- Rahul</b>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"Perfect balance of sweetness and freshness."</p>
+<b>- Sneha</b>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Visit Nature Scoop</h2>
+
+<p>📍 Rajahmundry</p>
+
+<p>📞 +91 9352890055</p>
+
+<p>📧 hello@naturescoop.com</p>
+
+<br>
+
+<a href="#" class="btn">Order Now</a>
+
+</section>
+
+<footer>
+
+© 2026 Nature Scoop | Fresh • Organic • Delicious
+
+</footer>
+
+</body>
+</html>
